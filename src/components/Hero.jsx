@@ -8,7 +8,7 @@ const Hero = () => {
                 <h1 className="title">
                     <span className="highlight">AI & Machine Learning Engineer</span>
                 </h1>
-                <span className="subtitle" style={{ margin: '-1rem 0 2rem' }}>
+                <span className="subtitle">
                     Founder, Teknacity Labs • MCA Graduate (2026)
                 </span>
                 <p className="description">
