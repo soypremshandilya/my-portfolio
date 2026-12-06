@@ -9,10 +9,10 @@ const Hero = () => {
                     <span className="highlight">AI & Machine Learning Engineer</span>
                 </h1>
                 <span className="subtitle" style={{ margin: '-1rem 0 2rem' }}>
-                    Final Year MCA Student
+                    Founder, Teknacity Labs • MCA Graduate (2026)
                 </span>
                 <p className="description">
-                    I design intelligent, data-driven systems and scalable applications using machine learning, deep learning, and modern software engineering practices.
+                    I design intelligent, data-driven systems, agentic AI workflows, and scalable full-stack applications using machine learning, deep learning, and modern software engineering practices.
                 </p>
                 <div className="hero-buttons">
                     <a href="#projects" className="btn cta-btn">View My Projects</a>

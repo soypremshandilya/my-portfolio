@@ -10,16 +10,16 @@ const About = () => {
                 <div className="about-content">
                     <div className="about-text">
                         <p className="lead">
-                            I’m <strong>Prem Shandilya</strong>, a final-year MCA student and <strong>Software Engineer</strong> with a strong focus on <strong>Artificial Intelligence and Machine Learning</strong>. I’m deeply interested in designing intelligent systems that can learn from data, recognize patterns, and make meaningful predictions to solve real-world problems.
+                            I’m <strong>Prem Shandilya</strong>, a <strong>2026 MCA graduate</strong>, <strong>Software Engineer</strong>, and the founder of <strong>Teknacity Labs</strong> with a strong focus on <strong>Artificial Intelligence, Machine Learning, and Agentic AI</strong>. I’m deeply interested in designing intelligent systems that can learn from data, reason autonomously, and solve real-world problems.
                         </p>
                         <p>
-                            My experience includes working on <strong>machine learning models</strong>, deep learning architectures, and data-driven applications, where I’ve applied concepts like feature engineering, model optimization, and performance evaluation. I enjoy experimenting with algorithms, understanding how models behave, and improving them through iteration and analysis.
+                            From <strong>May 2026 to October 2026</strong>, I worked at <strong>ECO EV Green</strong> as an <strong>AI Intern</strong>, where I gained hands-on experience building <strong>machine learning models</strong>, deep learning architectures, and data-driven applications—applying feature engineering, model optimization, and performance evaluation to real-world challenges.
                         </p>
                         <p>
-                            Alongside AI/ML, I have a solid background in <strong>Python, Java</strong>, data structures, and <strong>full-stack development</strong>, which allows me to build complete end-to-end solutions—from data preprocessing and model training to deployment-ready interfaces. I believe strong software engineering principles are just as important as good models.
+                            In <strong>October 2026</strong>, I launched my startup, <strong>Teknacity Labs</strong>, where I have been building and delivering <strong>AI Services and Tools</strong>, <strong>Full Stack Systems</strong>, and <strong>Machine Learning and Agentic AI services</strong>. Alongside AI/ML, my solid background in <strong>Python, Java</strong>, data structures, and full-stack development allows me to build complete end-to-end solutions—from data preprocessing and model training to deployment-ready interfaces.
                         </p>
                         <p>
-                            This portfolio represents my journey in AI, machine learning, and software development, showcasing projects that reflect my curiosity, problem-solving mindset, and commitment to continuous learning. My goal is to grow as an engineer who not only builds intelligent systems but also makes them reliable, scalable, and impactful.
+                            This portfolio represents my journey across AI, machine learning, full-stack engineering, and entrepreneurship, showcasing projects that reflect my curiosity, problem-solving mindset, and commitment to continuous learning. My goal is to build intelligent systems that are reliable, scalable, and impactful.
                         </p>
 
                         <div className="skills-tags">

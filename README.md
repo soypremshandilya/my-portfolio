@@ -1,6 +1,6 @@
 # 🌐 Portfolio Website
 
-A modern, dark-themed **single-page portfolio website** built to showcase my profile as an **AI & Machine Learning–focused Software Engineer** and **Final Year MCA student**.
+A modern, dark-themed **single-page portfolio website** built to showcase my profile as an **AI & Machine Learning–focused Software Engineer**, **2026 MCA Graduate**, and **Founder of Teknacity Labs**.
 
 The website features a clean UI, smooth animations, and a responsive layout, highlighting my skills, projects, and experience in a professional way.
 
